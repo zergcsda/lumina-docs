@@ -1,0 +1,50 @@
+# Lumina: Offline Arcade Games
+
+> Lumina packs 9 handcrafted pixel-art arcade and puzzle games into one offline app for iPhone and iPad: Circuit Puzzle, Neon Tank, Survivor, Match-3, Bubble Shooter, Minesweeper, Blocks, 2048 (4x4 & 5x5), and Neon Diner. No Wi-Fi needed.
+
+## Overview
+
+- **App Name**: Lumina: Offline Arcade Games (Lumina 离线像素街机合集)
+- **Category**: Game
+- **Platforms**: iOS, iPadOS
+- **Pricing**: Free to download
+- **Official Website**: https://lumina.keepsub.com/
+- **App Store**: https://apps.apple.com/app/id6756712590
+- **Support Contact**: support@keepsub.com
+- **Publisher**: KeepSub
+
+## Key Features
+
+- 9 handcrafted pixel-art games in one app: Circuit Puzzle, Neon Tank, Survivor, Match-3, Bubble Shooter, Minesweeper, Blocks, 2048, and Neon Diner
+- 100% offline gameplay designed for flights, commutes, and quick breaks
+- Built natively for iPhone and iPad with no Wi-Fi required
+- Free to download
+
+## Frequently Asked Questions
+
+### What games are included in Lumina?
+Lumina includes 9 pixel-art games in one app: Circuit Puzzle, Neon Tank, Survivor, Match-3, Bubble Shooter, Minesweeper, Blocks, 2048 (4x4 and 5x5), and Neon Diner.
+
+### Does Lumina require Wi-Fi or an internet connection?
+No. All 9 games in Lumina are playable completely offline on iPhone and iPad.
+
+### Is Lumina free to download?
+Yes. Lumina is free to download on the App Store for iPhone and iPad.
+
+## Official Pages
+
+- [Home (English)](https://lumina.keepsub.com/)
+- [主页 (中文)](https://lumina.keepsub.com/index_zh.html)
+- [Support](https://lumina.keepsub.com/support.html)
+- [Privacy Policy](https://lumina.keepsub.com/privacy.html)
+- [App Store](https://apps.apple.com/app/id6756712590)
+
+## More Apps & Sites by KeepSub
+
+- [DualShot](https://dualshot.keepsub.com/) — Front and back dual-camera video & photo recorder (iOS & Android)
+- [TimeCube](https://timecube.keepsub.com/) — Gamified Pomodoro focus timer, habit tracker & collectible cards (iOS, iPad, Apple Watch)
+- [Dice Math 3D](https://dicemath.keepsub.com/) — 3D tabletop dice arithmetic practice for Grades 1–9 (iOS, iPad, Apple Watch)
+- [headsup: Tilt & Guess](https://headsup.keepsub.com/) — Offline forehead word-guessing party game with 26 decks (iOS)
+- [Lumina](https://lumina.keepsub.com/) — 9 offline pixel-art arcade & puzzle games in one app (iOS & iPad)
+- [Tithe of Ash](https://titheofash.keepsub.com/) — Offline gothic pixel-art action RPG (iOS & iPad)
+- [AI 创业雷达 (FounderRadar)](https://aihot.keepsub.com/) — Curated daily AI & indie founder intelligence
