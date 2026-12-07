@@ -17,7 +17,7 @@
   border-radius: 12px;
   margin: 0 0 16px;
 }
-.product-document .document-hero h1 {
+.product-document .document-hero :is(h1, .localized-heading) {
   font-size: clamp(1.8rem, 5vw, 3.4rem);
   line-height: 1.1;
   letter-spacing: -.035em;
